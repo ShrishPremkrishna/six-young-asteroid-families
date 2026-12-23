@@ -1,0 +1,67 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{graphicx,amsmath,microtype,booktabs,caption,xcolor}
+\usepackage[hidelinks]{hyperref}
+\captionsetup{font=small,labelfont=bf}
+\newcommand{\degr}{\ensuremath{^{\circ}}}
+\hypersetup{pdftitle={Six young asteroid families found by crowding and confirmed by their angles},pdfauthor={Shrish Premkrishna}}
+\input{numbers.tex}
+\input{text_vars.tex}
+\setlength{\parskip}{3pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Six young asteroid families found by crowding and confirmed by their angles\par}\vspace{8pt}
+{\large Shrish Premkrishna}\\[2pt]{\small 23 December 2026}
+\end{center}
+
+\begin{abstract}\noindent
+\input{abstract.tex}
+\end{abstract}
+
+\section{Introduction}
+When two asteroids collide, the pieces leave on almost the same orbit. Planets then turn each orbit at a slightly different rate, so within a few million years the pieces point in all directions, although their orbits keep nearly the same size, shape and tilt. A family this young can still be wound back to the moment it formed (Nesvorn\'y et al.\ 2002; review by Novakovi\'c et al.\ 2022). That makes young families the cleanest record of how often asteroids break, and a likely source of dust and meteorites.
+
+This work rests on that of D.~Nesvorn\'y and co-workers: their catalogue of proper elements for 1.25 million asteroids (Nesvorn\'y et al.\ 2024), their census of 335 main-belt families (Nesvorn\'y 2026a), and their search for young families, which found 63 new ones and dated them (Nesvorn\'y et al.\ 2026b). That search links asteroids that are close in all five long-lived orbital quantities at once: size, eccentricity, inclination and the two angles that give the direction of perihelion and of the line of nodes, tried at a hundred epochs in the past. With five quantities, three bodies are enough. Its authors write that small members can drift under sunlight re-radiated as heat (the Yarkovsky effect), so that ``the set of young families reported here with $t_{\rm age}>1$\,Myr is therefore largely incomplete''.
+
+Looking for crowding first and testing convergence second is just as well established. The same authors took the members of their families from clustering in three quantities before testing the angles, and by testing older lists for convergence Nesvorn\'y (2026a) found eight more young families. What is new here is a systematic search for crowding at small scales over the whole belt, including inside old families; an angle test calibrated against each group's own neighbours; and a test on asteroids that were not in the catalogue. We first ask, on synthetic families, what this search and the one in five quantities find at each age (Section~\ref{s:detect}), and then report what ours finds on the real sky (Section~\ref{s:groups}).
+
+\section{Data and method}
+\textbf{Catalogue.} We use the published proper elements of \Nbodies\ asteroids between 2.0 and 3.6\,au (Nesvorn\'y et al.\ 2024), with their precession rates $g$ and $s$ and the angles released with the young-family search. It is built from orbits known in February 2024.
+
+\textbf{Step 1, crowding.} Distances are measured in the usual velocity metric of Zappal\`a et al.\ (1990),
+$d^2=v^2\left[\tfrac54(\delta a/a)^2+2(\delta e)^2+2(\delta\sin i)^2\right]$, with $v$ the orbital speed. For every asteroid we count neighbours within 5, 8, 12, 18 and 25\,m\,s$^{-1}$ and compare with the number expected from the shell at 100--160\,m\,s$^{-1}$. $L$ is the largest $-\log_{10}$ of the Poisson probability. Bodies with $L>8$ are linked to their neighbours into knots. There are \Nknots. Two catalogues with every position blurred by 45\,m\,s$^{-1}$ per axis, which removes small-scale structure, still give \NblurA\ and \NblurB, so about one knot in nine would appear without any. No angle is used.
+
+\textbf{Step 2, angles.} For each knot with at least five members (at most the 30 nearest its centre) we wind the angles back to each time $T$ up to 5\,Myr, and find the smallest radius $\rho$ around a member that holds 60\% of them. We do the same for perihelia alone and nodes alone. The reference keeps each member's rates and replaces its two present angles by those of a random asteroid 200--2000\,m\,s$^{-1}$ away. A knot passes if any of the three probabilities, from up to 20\,000 draws, is below $10^{-4}$. The scan over time and centre is inside the reference, so it needs no further correction. The rule was fixed before the angles of any knot were looked at, except those of (17517) (Section~\ref{s:limits}).
+
+\textbf{Step 3, bodies not in the catalogue.} Asteroids that were not in the 2024 catalogue played no part in steps 1 and 2. We took them from the Minor Planet Center file of 21 December 2026, computed their elements by integrating the orbits for 1.2\,Myr with the four giant planets (a Wisdom \& Holman 1991 integrator), and accepted those that fall inside a knot in $a$, $e$ and $\sin i$ only. The old members alone predict where a new member's angles must point. The $p$-value is the share of up to 400 neighbouring asteroids whose angles would fit as well. A group is called a family here only if its new bodies agree at a combined (Fisher) $P<0.01$.
+
+\section{Results}
+\subsection{Known families}
+Of the \Nyoung\ tested knots that match a published family younger than 10\,Myr, \NyoungPass\ pass; for ages under 5\,Myr, \NfivePass\ of \Nfive. Of \Nold\ that match an older or undated family, \NoldPass\ pass. A pass shows that the angles are related, which also happens in some old families; we have not traced each case. This is why passing is not enough here to claim a family. Of \Nun\ knots matching no family in the census, \NunPass\ pass, against \Nchance\ expected by chance. (A few of these sit at the limit and depend on the random draws: with 400\,000 draws the same \NunPass\ pass, and one more, (421122).) One of the \NunPass, a knot of 16 bodies, belongs with the Datura family across a weak resonance with Mars: two of the 16, (452713) and (485010), are listed as Datura members (Vokrouhlick\'y et al.\ 2017, 2024).
+
+\input{sec_detect.tex}
+
+\subsection{Seven groups}\label{s:groups}
+\input{sec_groups.tex}
+\begin{table}[t]\centering\small\setlength{\tabcolsep}{3.6pt}
+\caption{The six families and one candidate ($^{c}$). $H$, $D$: absolute magnitude and diameter in km of the largest body, for an assumed albedo of 0.20. $D_{\rm p}$: diameter of a sphere holding all known members, a lower limit for the parent. $n$: members in the 2024 catalogue. $a_{\rm p}$ (au), $e_{\rm p}$, $i_{\rm p}$ (deg): median proper elements. $L$: crowding, $-\log_{10}$ of the chance probability; $L_{\rm B}$: the same in the independent elements of the Asteroid Families Portal. $\rho$, $T$: tightest alignment of 60\% of the members in both angles, and its epoch in Myr, from published rates without drift. $T$ is not an age: compare (2431), 1.2 here and about 0.7 in Table~\ref{t:ages}. New: bodies not in the catalogue whose angles agree at $p<0.05$, of those tested; $P_{\rm new}$: their combined probability.}\label{t:groups}
+\input{tab_groups.tex}\end{table}
+\begin{figure}[t]\centering\includegraphics[width=.86\linewidth]{../figures/fig_map.pdf}
+\caption{Where the groups lie. Pale dots: a sample of all asteroids; dark dots: those whose proper eccentricity is uncertain by more than 150\,m\,s$^{-1}$, which marks the ``Land of Confusion'' of Nesvorn\'y et al.\ (2026c) and the edges of other resonances.}\label{f:map}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=\linewidth]{../figures/fig_close.pdf}
+\caption{Winding the angles back. Blue: radius that holds 60\% of a group's members in perihelion and node, from published angles and rates, without thermal drift. Grey: the same for the group's own rates with the angles of unrelated neighbours. The angles played no part in choosing the groups, except that (17517) had been noticed earlier (Section~\ref{s:limits}).}\label{f:close}\end{figure}
+
+\subsection{Earlier reports}
+\input{sec_prior.tex}
+
+\input{sec_ages.tex}
+
+\input{sec_end.tex}
+
+\appendix
+\section{Members and new bodies}
+\small Members in the 2024 catalogue, chosen by crowding alone, largest first; some will be unrelated bodies: from the local background about two are expected in (21096) and one each in (1925) and (17517). About a tenth of the members have been seen at one opposition only, and their orbits are poor. An asterisk marks a new body whose angles do not agree at $p<0.05$. Orbital data are in \texttt{data/members.csv}.\par\medskip
+\input{members.tex}
+\begin{table}[h]\centering\small\caption{Bodies that were not in the catalogue. Most were linked or given usable orbits after it was made; two were in the Minor Planet Center file of February 2024 as one-opposition objects. $U$: orbit uncertainty code of the Minor Planet Center (0 best). Misfit: smallest distance in the two angles from the group's centre, within 0.2\,Myr of the epoch set by the old members.}\label{t:new}\input{tab_new.tex}\end{table}
+\begin{table}[h]\centering\small\caption{The other \Nleft\ unlisted knots that pass the angle test. They are \emph{not} claimed as families: none has been confirmed with new bodies (see Section~\ref{s:groups}), and those inside a large old family (last column) may be structure of that family. Columns as in Table~\ref{t:groups}.}\label{t:left}\input{tab_left.tex}\end{table}
+\end{document}

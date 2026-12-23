@@ -1,0 +1,39 @@
+\section{Discussion}
+\DiscussDetect
+
+\textbf{What would change these results.} Colours or spectra of the faint members would test common composition; too few have been measured. Orbits measured over more years would settle the marginal members. A dense cluster could also come from an asteroid that spun itself apart instead of being hit; angles cannot tell the two apart, and we use ``breakup'' for either.
+
+\section{Limits}\label{s:limits}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item Knots are selected at a fixed crowding level, so families that are loose, poor in known members, or inside dense regions are missed. The angle test looks back only 5\,Myr, so it misses most older families.
+\item The new-body test is the only one on asteroids the search had not used. It rests on one body for (2431), and on two to five for the others.
+\item All angles and most elements come from one catalogue. The Belgrade elements check the crowding, not the angles. For the new bodies we integrated the orbits ourselves, with the four giant planets only. For the catalogued members our angles match the published ones to better than 1\degr\ in three groups, but differ by 5--11\degr\ in (2431) and (4284) and by tens of degrees in (1925). That is why the epoch used to test the new bodies of (1925) is 0.5\,Myr, against 1.4 in Table~\ref{t:groups}.
+\item The first round of the new-body test was run on six of the groups with slightly different settings and gave the same verdicts; the numbers here are a second run with one code for all seven, made after those verdicts were known. That first round cannot be repeated from the repository; the second can. Two of the new bodies of (17517), 2022~BQ$_{76}$ and 2024~WJ$_{86}$, had already been noticed in an earlier search because their angles converge. Without them its combined probability is \PseventeenThree.
+\item (17517) is a special case: we first noticed it in an earlier search that used the angles. Crowding alone finds it again, but its angles had been seen when the rule was fixed, so for it only the new bodies are a fresh test.
+\item The angle rule was fixed before the first run, which used angles from our own integrations. The numbers here repeat it with the published angles; the seven groups pass both ways.
+\item Sizes assume an albedo of 0.20 and can be wrong by a factor of about 1.5.
+\end{itemize}
+
+\section*{Data, code and how this was made}
+The repository that holds this paper contains the code, the tables and the member lists, and one command that downloads the public inputs, repeats the search, the angle test, the test on new bodies, the check against the Belgrade elements and the scoring of the synthetic families, and remakes the tables, figures and paper. A longer mode also repeats the orbit integrations behind the synthetic families and the ages, which are otherwise read from stored results. The first synthetic integrations, over 1.2\,Myr, and the ages in Table~\ref{t:ages} and of the published families were computed on a Linux machine; everything else, including the 5\,Myr elements of all \Nsyn\ synthetic families, on an Apple M4 Pro. \MachineNote\ On another processor expect small differences of this kind. Not repeatable from it: the first round of the tests, and the cutting of the orbit files from the Minor Planet Center file of 21 December 2026, which is not kept online (the code is included). Inputs: proper elements, angles and family lists from the pages of D.~Nesvorn\'y, Southwest Research Institute (the 153 families of the 2024 paper are also in the NASA Planetary Data System, doi:10.26033/5hyq-6k90).
+
+\textbf{Acknowledgements.} This work uses data and services of the International Astronomical Union's Minor Planet Center, the Asteroid Families Portal (University of Belgrade; Radovi\'c et al.\ 2017), the AstDyS service (SpaceDyS and University of Pisa), and the JPL Horizons system of the Jet Propulsion Laboratory.
+
+\textbf{This work was done by AI agents (Claude, Anthropic) under the author's direction: the search, the tests, the code and the text. No human expert has reviewed it.}
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{0pt}
+\bibitem{r1} Carruba, V., et al.\ 2024, MNRAS 528, 796. doi:10.1093/mnras/stad3968
+\bibitem{h} Honsov\'a, E.\ 2025, Master's thesis, Masaryk University, Brno
+\bibitem{r2} Marshall-Lee, A., et al.\ 2026, Icarus 445, 116862. doi:10.1016/j.icarus.2025.116862
+\bibitem{r3} Nesvorn\'y, D., Bottke, W.~F., Dones, L., Levison, H.~F.\ 2002, Nature 417, 720. doi:10.1038/nature00789
+\bibitem{r4} Nesvorn\'y, D., et al.\ 2024, ApJS 274, 25. doi:10.3847/1538-4365/ad675c
+\bibitem{r5} Nesvorn\'y, D.\ 2026a, ApJS 283, 63 (the census). doi:10.3847/1538-4365/ae4bd4
+\bibitem{r6} Nesvorn\'y, D., Vokrouhlick\'y, D., Bro\v{z}, M., Roig, F.\ 2026b, Icarus 443, 116768 (the young-family search). doi:10.1016/j.icarus.2025.116768
+\bibitem{r7} Nesvorn\'y, D., Bottke, W.~F., Vokrouhlick\'y, D.\ 2026c, AJ, in press, arXiv:2612.31543
+\bibitem{r8} Novakovi\'c, B., et al.\ 2022, Celest.\ Mech.\ Dyn.\ Astron.\ 134, 34. doi:10.1007/s10569-022-10091-7
+\bibitem{rad} Radovi\'c, V., et al.\ 2017, MNRAS 470, 576. doi:10.1093/mnras/stx1273
+\bibitem{r9} Vokrouhlick\'y, D., et al.\ 2017, A\&A 598, A91. doi:10.1051/0004-6361/201629670
+\bibitem{r10} Vokrouhlick\'y, D., et al.\ 2024, A\&A 681, A23. doi:10.1051/0004-6361/202347670
+\bibitem{r11} Wisdom, J., Holman, M.\ 1991, AJ 102, 1528. doi:10.1086/115978
+\bibitem{r12} Zappal\`a, V., Cellino, A., Farinella, P., Kne\v{z}evi\'c, Z.\ 1990, AJ 100, 2030. doi:10.1086/115658
+\end{thebibliography}
